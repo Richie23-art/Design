@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pretty</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./src/output.css" />
+  <title>Document</title>
+</head>
+<body class="bg-blue-950 text-white antialiased min-h-screen">
+
+  <!-- Header: show full nav on md+; mobile shows only brand + Join button -->
+  <header class="border-b">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <!-- Brand (always visible) -->
+      <a href="#" class="text-2xl font-semibold">Happy's Concept</a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden md:block">
+        <ul class="flex space-x-6 text-white">
+          <li><a href="#" class="hover:underline">Home</a></li>
+          <li><a href="#" class="hover:underline">Product</a></li>
+          <li><a href="#" class="hover:underline">Pricing</a></li>
+          <li><a href="#" class="hover:underline">Contact</a></li>
+          <li><a href="#" class="hover:underline">Login</a></li>
+        </ul>
+      </nav>
+
+      <!-- Join button (always visible) -->
+      <a href="#" class="bg-blue-400 text-blue-950 px-4 py-2 rounded text-sm md:text-base">Join Us ➡</a>
+    </div>
+  </header>
+
+  <!-- Main: single column on mobile, two columns on md+; left and right match height on desktop -->
+  <main class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+    <!-- Left content -->
+    <section class="flex flex-col justify-center p-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-blue-300 mb-4">Join Us</h2>
+
+      <p class="text-2xl md:text-3xl leading-tight mb-6">
+        Highly
+        <span class="block">Distinguished</span>
+        <span class="block">Courses</span>
+      </p>
+
+      <p class="mb-6 text-sm md:text-base">We know how large objects will act.<br>But things on the small scale...</p>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <button class="bg-blue-300 text-blue-950 rounded px-6 py-2 w-full sm:w-auto">Get Quote Now</button>
+        <button class="border border-blue-300 text-blue-300 rounded px-6 py-2 w-full sm:w-auto">Learn More</button>
+      </div>
+    </section>
+
+    <!-- Right images: two columns, each column stacks two images.
+         Images use fixed height on mobile and fill the column on desktop to match left section height. -->
+    <section class="flex gap-2 h-full">
+      <div class="flex flex-col gap-2 flex-1">
+        <img src="./cinderalla1.jpeg" alt="cinderalla" class="w-full object-cover rounded shadow h-40 md:h-full">
+        <img src="./cinderalla2.jpeg"  alt="testing2"  class="w-full object-cover rounded shadow h-40 md:h-full">
+      </div>
+
+      <div class="flex flex-col gap-2 flex-1">
+        <img src="./cinderalla3.jpeg" alt="testing" class="w-full object-cover rounded shadow h-40 md:h-full">
+        <img src="./cinderalla4.jpeg" alt="happydogs" class="w-full object-cover rounded shadow h-40 md:h-full">
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
+
+</body>
+</html>
